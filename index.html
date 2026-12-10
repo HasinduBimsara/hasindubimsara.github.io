@@ -22,6 +22,18 @@
 </head>
 
 <body>
+  <div class="bg-motion" aria-hidden="true">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+    <div class="bg-grid"></div>
+    <div class="glass-bubbles" id="glass-bubbles"></div>
+    <div class="snow-container" id="snow-container"></div>
+    <div class="bg-overlay"></div>
+    <div class="christmas-baubles" id="christmas-baubles"></div>
+    <div class="christmas-stars" id="christmas-stars"></div>
+    <div class="christmas-sparkles" id="christmas-sparkles"></div>
+  </div>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg">
     <symbol id="i-home" viewBox="0 0 24 24">
       <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" />
@@ -367,7 +379,7 @@
         <h2 id="contact-title" class="section-title">Let’s work<span>Together</span></h2>
         <p class="section-intro">Have an opportunity, a project idea, or just want to say hello? I’d love to hear from
           you.</p>
-        <form id="contact-form" class="contact-form">
+        <form id="contact-form" class="contact-form" action="https://formspree.io/f/mgayobqk" method="POST">
           <div class="form-row"><label>Name<input name="name" autocomplete="name" placeholder="Your name"
                 maxlength="120" required /></label><label>Email<input name="email" type="email" autocomplete="email"
                 placeholder="you@example.com" maxlength="254" required /></label></div>
@@ -378,7 +390,7 @@
           <button class="send-button" type="submit">Let’s talk <svg class="icon " aria-hidden="true">
               <use href="#i-send"></use>
             </svg></button>
-          <p class="form-note">Opens a draft in your email app. You can review it before sending.</p>
+          <p class="form-note">I will receive your message directly in my inbox.</p>
         </form>
         <div class="contact-bottom"><a
             href="mailto:bimsarapremarathna123@gmail.com">bimsarapremarathna123@gmail.com</a><button id="copy-email"
