@@ -630,7 +630,7 @@ h1 span, .section-title span {
     .site-header { height: 100px }
     .nav-dock { top: 19px }
     .page-shell { grid-template-columns: 1fr; max-width: 600px; gap: 48px; margin-top: 12px; padding: 0 24px }
-    .profile-card { position: relative; top: auto; translate: 0 0; max-width: 350px; width: 100%; margin: auto; padding: 25px }
+    .profile-card { position: relative; top: auto; translate: 0 0; max-width: 350px; width: 100%; margin: auto; padding: 32px 28px 35px }
     .portrait { height: 280px }
     .profile-card h2 { font-size: 43px }
     .profile-card p { margin: 15px auto }
