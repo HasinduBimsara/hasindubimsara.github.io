@@ -540,9 +540,9 @@ h1 span, .section-title span {
 }
 
 /* Christmas Snowfall */
-.snow-container { position: fixed; inset: 0; pointer-events: none; z-index: 90 }
+.snow-container { position: fixed; inset: 0; pointer-events: none; z-index: 10 }
 .snowflake {
-    position: absolute; top: -10px; background: white; border-radius: 50%; opacity: 0.8; filter: blur(1px); animation: fall linear infinite
+    position: absolute; top: -10px; background: #fff; border-radius: 50%; opacity: 0.9; filter: blur(0.35px); box-shadow: 0 0 5px rgba(255, 255, 255, 0.8); animation: fall linear infinite
 }
 @keyframes fall { 0% { transform: translateY(-10vh) translateX(0) } 100% { transform: translateY(110vh) translateX(20px) } }
 
@@ -602,7 +602,8 @@ h1 span, .section-title span {
 }
 
 @media(prefers-reduced-motion:reduce) {
-    .bauble, .star, .sparkle, .snowflake { animation: none !important; opacity: 0.2 !important }
+    .bauble, .star, .sparkle { animation: none !important; opacity: 0.2 !important }
+    .snowflake { animation: none !important; top: var(--resting-top); opacity: 0.75 !important }
     .glass-bubble, .bg-blob, .bg-grid { animation: none !important }
     * { animation: none !important; transition: none !important }
 }

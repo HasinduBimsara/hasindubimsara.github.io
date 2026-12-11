@@ -211,9 +211,10 @@ document.getElementById('contact-form').addEventListener('submit', async event =
       flake.style.width = size + 'px';
       flake.style.height = size + 'px';
       flake.style.left = Math.random() * 100 + '%';
+      flake.style.setProperty('--resting-top', Math.random() * 100 + 'vh');
       flake.style.opacity = Math.random() * 0.7 + 0.3;
       flake.style.animationDuration = (Math.random() * 8 + 5) + 's'; // 5s to 13s fall speed
-      flake.style.animationDelay = (Math.random() * 10) + 's';
+      flake.style.animationDelay = -(Math.random() * 13) + 's';
       snowContainer.appendChild(flake);
     }
   }
